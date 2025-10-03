@@ -1,0 +1,299 @@
+JavaScript Test(20 Questions- Max 2 Hours)
+
+1. What is the difference between var, let, and const?
+    var->
+    var is  Scope
+    var does not have be Declared
+    var is binds in this keyword 
+
+    let-> let is block of scope and Global Scope
+            let is can not redeclared 
+            let is binds not this
+            let is 	Reassign value 
+ 
+    const ->  const is a blockof scope
+              const is connot redeclared
+                not Reassign
+ 
+ 
+___________________________________________________________________________________________________________
+
+2. Explain how hoisting works in JavaScript.
+
+    javaScript code runs line to line and Variables and function check  javaScript
+    and Variables value null and undefind or value assignand function can be call normal and object and class
+
+    <p id="output"></p>
+    let x=10;
+    let y=20;
+    let z=x+y;
+
+    demo="hello";
+    var demo;
+    document.getElementById("output").innerHTML=z;
+ 
+ 
+___________________________________________________________________________________________________________
+
+3. What is the difference between == and ===?
+
+==   Comparison into value check and 
+===  Comparison and value check and data type check 
+ 
+ 
+___________________________________________________________________________________________________________
+
+4. What is the purpose of the this keyword? How does its value get determined?
+
+ this keyword a refers the global object  and execute code  the current function or method.
+ functions to access properties or methods of the object is same function and value difference
+
+ const abc= {
+    name:"mohan",
+    city:"Boatd",
+    age:"21",
+    data:function ()
+    {
+        return this.name +" "+this.city+" "+ this.age;
+    }
+ }
+ document.getElementById("output).innerHTML=abc.data();
+ 
+ 
+___________________________________________________________________________________________________________
+
+5. What are arrow functions, and how are they different from normal functions?
+
+arrow function is shorter => keybord to defind  or all return value this to used and 
+noraml function is function keybord and function all log Syantax return value this to used
+ 
+ 
+___________________________________________________________________________________________________________
+
+6. Given an array, return a new array containing only the unique values.
+
+// Input: [1, 2, 2, 3, 4, 4]  Output: [1,2,3,4]
+ const arr = [1, 2, 2, 3, 4, 4];
+const uniqueArray = [... new Set(arr)];
+console.log(uniqueArray);
+ 
+___________________________________________________________________________________________________________
+
+7. Write a function to reverse the words in a sentence.
+
+// Input: "Hello World" Output: "World Hello"
+ function reverseWords(sentence) {
+    return sentence.split(/\s+/).reverse().join(' ');
+}
+
+const input = "Hello World";
+const output = reverseWords(input);
+console.log(output);
+
+ 
+___________________________________________________________________________________________________________
+
+8. Write a function that returns the second largest number in an array.
+ 
+ 
+<h1>the second largest number in an array</h1>
+<body>
+    <p id="output"></p>
+    <script>
+        let abc=[20,30,45,67,34,56,32,25,50];
+        abc.sort(function (a,b)
+            {
+                return b-a;
+            }
+        )
+      
+        document.getElementById("output").innerHTML=abc[1];
+    </script>
+___________________________________________________________________________________________________________
+
+9. Write a function that takes a number and returns:
+
+ - "Fizz" if divisible by 3
+ - "Buzz" if divisible by 5
+ - "FizzBuzz" if divisible by both
+ - The number otherwise
+
+ function FizzBuzz (number)
+{
+    if(number%5==0 && number%3==0 )
+    {
+         return "FizzBuzz" 
+    }
+    
+    else if(number%5==0)
+    {
+         return "Buzz" 
+    }
+    else if(number%3==0 )
+    {
+        return "Fizz"
+    }
+    else {
+        return number
+    }
+
+}
+  console.log(FizzBuzz(15));
+   
+
+___________________________________________________________________________________________________________
+
+10. What is JSON.stringify() and JSON.parse() used for?
+JSON.stringify()
+->  JSON in JavaScript object or value into a JSON string.
+and sending data from into web server in data a string
+
+JSON.parse()
+-> JSON string back into a JavaScript 
+and receiving data from into web server in data a string
+ 
+ 
+___________________________________________________________________________________________________________
+
+11. What is the difference between localStorage and sessionStorage?
+
+    localStorage
+
+  -> the localStorage is tab close and data store localStorage store browser
+
+
+   localStorage.setItem("name", "ronak");
+   console.log(localStorage.getItem("name"));
+
+    sessionStorage  
+    
+-> The sessionStorage is tab close is not data store the browser
+
+    sessionStorage.setItem("name", "mahek");
+    sessionStorage.getItem("name");
+___________________________________________________________________________________________________________
+
+12. Write a function to sum all numbers in an array.
+
+// Input: [1, 2, 3, 4] → Output: 10
+
+function sumArray(arr) {
+  let sum = 0;
+  for (let i = 0; i < arr.length; i++) {
+    sum += arr[i];
+  }
+  return sum;
+}
+
+const numbers = [1, 2, 3, 4];
+const result = sumArray(numbers);
+console.log(result); 
+
+___________________________________________________________________________________________________________
+
+13. Write a function to filter out even numbers from an array.
+
+// Input: [1, 2, 3, 4, 5, 6] → Output: [2, 4, 6]
+function filterEvenNumbers(arr) {
+  return arr.filter(number => number % 2 === 0);
+}
+
+const inputArray = [1, 2, 3, 4, 5, 6];
+const evenNumbers = filterEvenNumbers(inputArray);
+console.log(evenNumbers); 
+
+___________________________________________________________________________________________________________
+
+14. Write a function to merge two arrays into one.
+
+// Input: [1,2], [3,4] → Output: [1,2,3,4]
+
+const arr1=[1,2];
+const arr2=[3,4];
+const arr3=[...arr1,...arr2];
+console.log(arr3);
+
+___________________________________________________________________________________________________________
+
+15. Write a function to join an array of strings with commas.
+
+// Input: ["apple", "banana", "mango"] → Output: "apple,banana,mango"
+
+const arr=["apple", "banana", "mango"];
+
+const value=arr.join(",");
+
+console.log(value);
+
+___________________________________________________________________________________________________________
+
+16. What are data types in JavaScript? Describe at least five of them with examples.
+->There are data types  primitive and non-primitive  types.
+ JavaScript data types categorize bas data types user choice
+
+ 1 string 
+
+    let abc="hello"
+    console.log( typeof abc);
+
+ 2 number
+ 
+let xyz=123;
+console.log(typeof xyz);
+
+ 3 Boolean
+let pqr=true;
+console.log(typeof pqr);
+
+ 4 object
+
+ const person={
+    firstname:'ronak',
+    lastname:'joshi',
+    age:19
+ };
+ console.log(typeof person);
+
+ 5 undefind
+
+let def;
+console.log(typeof def);
+
+___________________________________________________________________________________________________________
+
+17. What is a function in JavaScript?
+   Functions are typically defined using the function keyword, 
+   followed by a name, parentheses , 
+   and curly braces {} closing function  call  code execute.
+
+   function myfun(a,b)
+    {
+        return a+b;
+    }
+   let result=myfun(10,20);
+
+   console.log(result);
+   
+___________________________________________________________________________________________________________
+
+18. What is an object in JavaScript?
+
+    Objects are collections of key-value  where each key is  property names a value.
+    
+___________________________________________________________________________________________________________
+
+19. Explain what events are in JavaScript and how event handling works in a webpage.
+        
+    there are event more than event  events:
+    click: When a user clicks on an element.
+    mouseover: When the mouse pointer moves over an element.
+    submit: When a form is submitted.
+    
+___________________________________________________________________________________________________________
+
+20. What is the output of this code and why?
+
+let a = [1, 2, 3];
+let b = a;
+b.push(4);
+console.log(a);
